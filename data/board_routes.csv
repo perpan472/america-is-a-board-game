@@ -1,0 +1,79 @@
+route_id,from_city,to_city,interstate,direction,road_mi,straight_mi,detour_pct,cars,color_hex,dist_source
+1,Seattle,Portland,5,North-South,169,145,16.6,2,#7a3e9d,Natural Earth network
+2,Portland,San Francisco,5/80,North-South,621,539,15.2,6,#7a3e9d,Natural Earth network
+3,San Francisco,Los Angeles,5,North-South,379,348,8.9,4,#7a3e9d,Natural Earth network
+4,Los Angeles,San Diego,5,North-South,120,111,8.1,1,#7a3e9d,Standard driving distance
+5,Los Angeles,Las Vegas,15,North-South,272,228,19.3,3,#614aa3,Natural Earth network
+6,San Diego,Phoenix,8,East-West,390,298,30.9,4,#c2302e,Natural Earth network
+7,Los Angeles,Phoenix,10,East-West,367,355,3.4,4,#c3322e,Natural Earth network
+8,Las Vegas,Salt Lake City,15,North-South,418,364,14.8,4,#614aa3,Natural Earth network
+9,San Francisco,Salt Lake City,80,East-West,726,596,21.8,7,#e5910c,Natural Earth network
+10,Seattle,Spokane,90,East-West,265,230,15.2,3,#e69f03,Natural Earth network
+11,Spokane,Billings,90,East-West,527,445,18.4,5,#e69f03,Natural Earth network
+12,Portland,Boise,84,East-West,413,345,19.7,4,#e59709,Natural Earth network
+13,Boise,Salt Lake City,84,East-West,325,296,9.8,3,#e59709,Natural Earth network
+14,Salt Lake City,Cheyenne,80,East-West,429,368,16.6,4,#e5910c,Natural Earth network
+15,Cheyenne,Denver,25,North-South,104,98,6.1,1,#4756aa,Natural Earth network
+16,Denver,Albuquerque,25,North-South,440,337,30.6,4,#4756aa,Natural Earth network
+17,Albuquerque,El Paso,25,North-South,263,231,13.9,3,#4756aa,Natural Earth network
+18,Albuquerque,Flagstaff,40,East-West,323,281,14.9,3,#db5b28,Natural Earth network
+19,Flagstaff,Phoenix,17,North-South,137,124,10.5,1,#5b4da5,Natural Earth network
+20,Flagstaff,Los Angeles,40/15,East-West,470,381,23.4,5,#db5b28,Standard driving distance
+21,Phoenix,El Paso,10,East-West,423,344,23.0,4,#c3322e,Natural Earth network
+22,Billings,Rapid City,90,East-West,363,284,27.8,4,#e69f03,Natural Earth network
+23,Billings,Fargo,94,East-West,598,566,5.7,6,#c2302e,Natural Earth network
+24,Rapid City,Sioux Falls,90,East-West,339,326,4.0,3,#e69f03,Natural Earth network
+25,Fargo,Sioux Falls,29,North-South,239,230,3.9,2,#3c5cac,Natural Earth network
+26,Fargo,Minneapolis,94,East-West,255,215,18.6,3,#c2302e,Natural Earth network
+27,Sioux Falls,Omaha,29,North-South,183,164,11.6,2,#3c5cac,Natural Earth network
+28,Minneapolis,Chicago,94,East-West,407,355,14.6,4,#c2302e,Natural Earth network
+29,Minneapolis,Des Moines,35,North-South,245,236,3.8,2,#2d63b0,Standard driving distance
+30,Des Moines,Omaha,80,East-West,133,122,9.0,1,#e5910c,Natural Earth network
+31,Des Moines,Chicago,80,East-West,333,308,8.1,3,#e5910c,Natural Earth network
+32,Des Moines,Kansas City,35,North-South,203,180,12.8,2,#2d63b0,Natural Earth network
+33,Cheyenne,Omaha,80,East-West,498,459,8.5,5,#e5910c,Natural Earth network
+34,Denver,Kansas City,70,East-West,599,553,8.3,6,#e48415,Natural Earth network
+35,Kansas City,St. Louis,70,East-West,248,236,5.1,2,#e48415,Standard driving distance
+36,Omaha,Kansas City,29,North-South,175,166,5.4,2,#3c5cac,Natural Earth network
+37,Kansas City,Oklahoma City,35,North-South,341,299,14.0,3,#2d63b0,Natural Earth network
+38,Oklahoma City,Dallas,35,North-South,202,191,5.8,2,#2d63b0,Natural Earth network
+39,Oklahoma City,Albuquerque,40,East-West,545,512,6.4,5,#db5b28,Natural Earth network
+40,Oklahoma City,Memphis,40,East-West,466,419,11.2,5,#db5b28,Standard driving distance
+41,Dallas,Houston,45,North-South,239,225,6.2,2,#2671a2,Natural Earth network
+42,Houston,San Antonio,10,East-West,197,189,4.2,2,#c3322e,Standard driving distance
+43,San Antonio,Dallas,35,North-South,271,253,7.1,3,#2d63b0,Natural Earth network
+44,San Antonio,El Paso,10,East-West,545,502,8.6,5,#c3322e,Natural Earth network
+45,Houston,New Orleans,10,East-West,345,318,8.5,3,#c3322e,Natural Earth network
+46,Dallas,Jackson,20,East-West,405,386,4.9,4,#cb402c,Standard driving distance
+47,Jackson,Birmingham,20,East-West,230,213,8.0,2,#cb402c,Natural Earth network
+48,Birmingham,Atlanta,20,East-West,144,139,3.6,1,#cb402c,Natural Earth network
+49,Jackson,New Orleans,55,North-South,187,163,14.7,2,#1e8194,Standard driving distance
+50,Jackson,Memphis,55,North-South,209,198,5.6,2,#1e8194,Natural Earth network
+51,Memphis,Nashville,40,East-West,211,195,8.2,2,#db5b28,Natural Earth network
+52,Memphis,St. Louis,55,North-South,280,242,15.7,3,#1e8194,Natural Earth network
+53,St. Louis,Chicago,55,North-South,293,263,11.4,3,#1e8194,Natural Earth network
+54,St. Louis,Indianapolis,70,East-West,242,229,5.7,2,#e48415,Natural Earth network
+55,Nashville,Birmingham,65,North-South,191,183,4.4,2,#178f86,Standard driving distance
+56,Nashville,Atlanta,24/75,East-West,250,215,16.3,2,#ce452b,Standard driving distance
+57,Nashville,Louisville,65,North-South,175,156,12.2,2,#178f86,Standard driving distance
+58,Louisville,Indianapolis,65,North-South,112,108,3.7,1,#178f86,Natural Earth network
+59,Indianapolis,Chicago,65,North-South,181,166,9.0,2,#178f86,Natural Earth network
+60,Indianapolis,Columbus,70,East-West,175,167,4.8,2,#e48415,Standard driving distance
+61,Chicago,Detroit,94,East-West,283,236,19.9,3,#c2302e,Standard driving distance
+62,Chicago,Cleveland,90,East-West,345,306,12.7,3,#e69f03,Standard driving distance
+63,Columbus,Cleveland,71,North-South,143,127,12.6,1,#1f8e74,Standard driving distance
+64,Columbus,Pittsburgh,70,East-West,185,161,14.9,2,#e48415,Standard driving distance
+65,Atlanta,Charlotte,85,North-South,237,226,4.9,2,#308c4b,Natural Earth network
+66,Charlotte,Washington,85/95,North-South,400,330,21.2,4,#308c4b,Standard driving distance
+67,Atlanta,Jacksonville,75/10,North-South,345,285,21.1,3,#248d68,Standard driving distance
+68,Jacksonville,Miami,95,North-South,341,326,4.6,3,#793e9d,Natural Earth network
+69,New Orleans,Jacksonville,10,East-West,538,503,7.0,5,#c3322e,Natural Earth network
+70,Pittsburgh,Washington,70/270,East-West,237,189,25.4,2,#e48415,Natural Earth network
+71,Cleveland,Buffalo,90,East-West,200,173,15.6,2,#e69f03,Natural Earth network
+72,Cleveland,New York,80,East-West,432,401,7.7,4,#e5910c,Natural Earth network
+73,Pittsburgh,Philadelphia,76,East-West,305,256,19.1,3,#e58c10,Standard driving distance
+74,Philadelphia,New York,95,North-South,95,81,17.3,1,#793e9d,Standard driving distance
+75,Washington,Philadelphia,95,North-South,145,123,17.9,1,#793e9d,Natural Earth network
+76,New York,Boston,95,North-South,215,190,13.2,2,#793e9d,Standard driving distance
+77,Buffalo,Boston,90,East-West,441,398,10.8,4,#e69f03,Natural Earth network
+78,Detroit,Cleveland,75/90,North-South,170,90,88.9,2,#248d68,Standard driving distance
