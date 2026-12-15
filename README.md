@@ -26,8 +26,14 @@ In total: 23,892 miles of routes, 231 cars.
 | `data/board_routes.csv` | All 78 routes: endpoints, interstate, road vs. straight-line miles, detour %, cars, color |
 | `data/America_Board_Game.gpkg` | Stations and routes as GIS layers (GeoPackage) |
 | `data/America_Board_Game.gdb.zip` | The same layers as a File Geodatabase for ArcGIS Pro |
+| `data/arcgis/America_Board_Game.aprx` | ArcGIS Pro project (Pro 3.7): one map with all 8 layers (stations, routes, train cars, destination tickets, real interstates, states, lakes, neighboring countries), symbolized in USA Contiguous Albers |
 | `scripts/network.py` | Builds the network: snaps cities to Natural Earth interstates and computes shortest-path road miles |
 | `scripts/export_layers.py` | Exports the board as GeoPackage + File Geodatabase |
+
+## Open it in ArcGIS Pro
+
+1. Unzip `data/America_Board_Game.gdb.zip` inside the `data` folder, so you get `data/America_Board_Game.gdb`.
+2. Open `data/arcgis/America_Board_Game.aprx`. It finds the layers through a relative path (`..\America_Board_Game.gdb`).
 
 ## Method
 
@@ -37,7 +43,7 @@ In total: 23,892 miles of routes, 231 cars.
 
 ## What's next
 
-- Rebuild the poster as an ArcGIS Pro project with these layers
+- Add a print layout to the ArcGIS Pro project so the full poster can be exported from Pro
 - Use the station network to explore faster routing between cities
 - A playable edition, possibly for the SCaRP lounges
 
